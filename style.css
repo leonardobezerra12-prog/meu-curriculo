@@ -1,0 +1,18 @@
+h1 {
+    color: rgb(4, 4, 86);
+background-color: white;
+padding: 20px;
+border: 3px solid black;
+}
+    
+body {
+    font-family: Arial, sans-serif;
+    background-color: lightgray;
+    margin: 100px;
+}
+h2 {
+    color:rgb(4, 4, 86);
+}
+h3 {
+    color:rgb(4, 4, 86);
+}
